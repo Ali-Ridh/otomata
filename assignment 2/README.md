@@ -1,3 +1,6 @@
+##ASSIGNMENT 2 (GROUP)
+##R done by Ali Ridho (5025231162)
+##Python done by Faiz Adli Nugraha (5025231174)
 Moore & Mealy Machine Simulator
 
 A compact simulator implementing simple Moore and Mealy machines.
